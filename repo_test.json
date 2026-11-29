@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.42",
+  "version": "3.43",
   "plugins": [
     {
       "id": "visuales",
@@ -220,6 +220,7 @@
      {
   "id": "torrentio-provider",
   "name": "Torrentio Peliculas",
+  "descriptionName": "Usa descargas de Torrents, es posible que se deba usar VPN cuando se vayan a descargar los medios",
   "type": "provider",
   "version": "1.0.0",
   "enabled": false,
@@ -228,6 +229,7 @@
     {
   "id": "torrentio-series",
   "name": "Torrentio Series",
+  "descriptionName": "Usa descargas de Torrents, es posible que se deba usar VPN cuando se vayan a descargar los medios",   
   "type": "provider",
   "version": "1.0.0",
   "enabled": false,
@@ -237,7 +239,7 @@
       "id": "cloudstream",
       "name": "CloudStream Oficial",
       "versionId": "1.0",
-      "descriptionName": "CloudStream Provider",
+      "descriptionName": "Oficial",
       "type": "provider",
       "category": "general",
       "enabled": true,
@@ -265,7 +267,7 @@
       "id": "cloudstream-mega",
       "name": "CloudStream Mega",
       "versionId": "1.0",
-      "descriptionName": "CloudStream Provider",
+      "descriptionName": "CloudStream Mega",
       "type": "provider",
       "category": "general",
       "enabled": true,
