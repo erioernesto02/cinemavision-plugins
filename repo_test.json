@@ -5,7 +5,7 @@
     {
       "id": "visuales",
       "name": "Visuales UCLV",
-      "versionId": "1.1",
+      "versionId": "1.2",
       "descriptionName": "Visuales UCLV",
       "type": "vod",
       "category": "local",
@@ -58,6 +58,8 @@
             "720p",
             "1080p",
             "EZTVx.to",
+            "2026",
+            "2025",
             "-",
             "mp4",
             "latino",
