@@ -1,11 +1,11 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.43",
+  "version": "3.44",
   "plugins": [
     {
       "id": "visuales",
       "name": "Visuales UCLV",
-      "versionId": "1.3",
+      "versionId": "1.4",
       "descriptionName": "Visuales UCLV",
       "type": "vod",
       "category": "local",
