@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.45",
+  "version": "3.46",
   "plugins": [
     {
       "id": "visuales",
@@ -214,6 +214,7 @@
       "baseUrl": "https://visuales.uclv.cu/",
       "description": "Biblioteca multimedia de Visuales UCLV con soporte para streaming y descarga",
       "indexFile": "listado.html",
+      "indexFileDay": 30, 
       "indexFileUrl": "https://visuales.uclv.cu/",
       "timeRequest": 24,
       "downloadName": "Visuales",
