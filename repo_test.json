@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.46",
+  "version": "3.47",
   "plugins": [
     {
       "id": "visuales",
@@ -80,6 +80,10 @@
           "supportedMediaTypes": [
             "movie",
             "tv",
+            "telenovela",
+            "familia",
+            "comedia",
+            "misterio",
             "animación"
           ],
           "subcategories": [
