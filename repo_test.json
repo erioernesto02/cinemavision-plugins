@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.51",
+  "version": "3.52",
   "plugins": [
     {
       "id": "visuales",
@@ -240,6 +240,15 @@
       "downloadName": "Visuales",
       "searchAvailibity": true
     },
+   {
+  "id": "com.cncverse.stremiobridge.ptsv1zpgjw36jl0",
+  "name": "CNCVerse Bridge · Main",
+  "version": "2.169.4467",
+  "description": "Cloudstream & Stremio plugin bridge para Eventos Deportivos, TV en vivo y VOD",
+  "endpoint": "https://cncverse.dpdns.org/u/p_tsv1zpgjw36jl0/stream/{type}/{id}.json",
+  "type": "stremio",
+  "enabled": true
+}
      {
   "id": "torrentio-provider",
   "name": "Torrentio Peliculas",
