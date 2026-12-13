@@ -1,11 +1,12 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.42",
+  "version": "3.50",
   "plugins": [
     {
+  {
       "id": "visuales",
       "name": "Visuales UCLV",
-      "versionId": "1.1",
+      "versionId": "1.10",
       "descriptionName": "Visuales UCLV",
       "type": "vod",
       "category": "local",
@@ -14,7 +15,15 @@
       "supportedMediaTypes": [
         "movie",
         "tv",
-        "animación"
+        "animación",
+        "crimen",
+        "drama",
+        "comedia",
+        "aventura",
+        "fantasia",
+        "ficción",
+        "anime",
+        "ciencia ficción"
       ],
       "capabilities": [
         "search",
@@ -30,7 +39,15 @@
           "name": "Series",
           "path": "Series",
           "supportedMediaTypes": [
-                "tv"
+                "tv",
+           "drama",
+           "misterio",
+           "crimen",
+           "drama",
+           "comedia",
+           "aventura",
+           "fantasia",
+           "ficción",
           ],
           "subcategories": [
             {
@@ -58,6 +75,8 @@
             "720p",
             "1080p",
             "EZTVx.to",
+            "2026",
+            "2025",
             "-",
             "mp4",
             "latino",
@@ -78,6 +97,10 @@
           "supportedMediaTypes": [
             "movie",
             "tv",
+            "telenovela",
+            "familia",
+            "comedia",
+            "misterio",
             "animación"
           ],
           "subcategories": [
@@ -212,6 +235,7 @@
       "baseUrl": "https://visuales.uclv.cu/",
       "description": "Biblioteca multimedia de Visuales UCLV con soporte para streaming y descarga",
       "indexFile": "listado.html",
+      "indexFileDay": 30, 
       "indexFileUrl": "https://visuales.uclv.cu/",
       "timeRequest": 24,
       "downloadName": "Visuales",
