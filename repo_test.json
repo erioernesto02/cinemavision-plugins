@@ -1,11 +1,11 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.57",
+  "version": "3.58",
   "plugins": [
     {
       "id": "visuales",
       "name": "Visuales UCLV",
-      "versionId": "1.10",
+      "versionId": "1.11",
       "descriptionName": "Visuales UCLV",
       "type": "vod",
       "category": "local",
@@ -51,7 +51,18 @@
           "subcategories": [
             {
               "name": "Ingles",
-              "path": "Series/Ingles"
+              "path": "Series/Ingles",
+               "supportedMediaTypes": [
+                "tv",
+           "drama",
+           "misterio",
+           "crimen",
+           "drama",
+           "comedia",
+           "aventura",
+           "fantasia",
+           "ficción",
+          ]
             },
             {
               "name": "Espanol",
