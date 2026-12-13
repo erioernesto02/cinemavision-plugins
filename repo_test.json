@@ -30,7 +30,10 @@
           "name": "Series",
           "path": "Series",
           "supportedMediaTypes": [
-                "tv"
+                "tv",
+           "drama",
+           "misterio",
+           "crimen"
           ],
           "subcategories": [
             {
