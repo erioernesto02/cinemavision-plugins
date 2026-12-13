@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.52",
+  "version": "3.53",
   "plugins": [
     {
       "id": "visuales",
@@ -248,7 +248,7 @@
   "endpoint": "https://cncverse.dpdns.org/u/p_tsv1zpgjw36jl0/stream/{type}/{id}.json",
   "type": "stremio",
   "enabled": true
-}
+},
      {
   "id": "torrentio-provider",
   "name": "Torrentio Peliculas",
