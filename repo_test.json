@@ -1,11 +1,11 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.49",
+  "version": "3.50",
   "plugins": [
     {
       "id": "visuales",
       "name": "Visuales UCLV",
-      "versionId": "1.8",
+      "versionId": "1.9",
       "descriptionName": "Visuales UCLV",
       "type": "vod",
       "category": "local",
@@ -14,7 +14,15 @@
       "supportedMediaTypes": [
         "movie",
         "tv",
-        "animación"
+        "animación",
+        "crimen",
+        "drama",
+        "comedia",
+        "aventura",
+        "fantasia",
+        "ficción",
+        "anime",
+        "ciencia ficción"
       ],
       "capabilities": [
         "search",
