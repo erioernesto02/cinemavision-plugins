@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.55",
+  "version": "3.56",
   "plugins": [
     {
       "id": "visuales",
@@ -246,7 +246,7 @@
   "version": "2.169.4467",
   "description": "Cloudstream y Stremio plugin bridge para Eventos Deportivos TV en vivo y VOD",
   "endpoint": "https://cncverse.dpdns.org/u/p_tsv1zpgjw36jl0/stream/{type}/{id}.json",
-  "type": "provider",
+  "type": "stremio",
   "enabled": true
 },
      {
