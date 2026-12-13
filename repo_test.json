@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.48",
+  "version": "3.49",
   "plugins": [
     {
       "id": "visuales",
