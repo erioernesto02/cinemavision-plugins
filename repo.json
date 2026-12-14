@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.52",
+  "version": "3.53",
   "plugins": [
     {
     "id": "visuales",
@@ -422,5 +422,50 @@
     "enabled": true,
     "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/series/tmdb:{tmdbId}:{season}:{episode}.json"
 },
+ {
+  "id": "com.cncverse.stremiobridge.ptsv1zpgjw36jl0",
+  "name": "CNCVerse",
+  "version": "2.169.4467",
+  "description": "Cloudstream y Stremio plugin bridge para Eventos Deportivos TV en vivo y VOD",
+  "endpoint": "https://cncverse.dpdns.org/u/p_tsv1zpgjw36jl0/stream/{type}/{id}.json",
+  "type": "stremio",
+  "enabled": true
+},
+     {
+  "id": "torrentio-provider",
+  "name": "Torrentio Peliculas",
+  "descriptionName": "Usa descargas de Torrents, es posible que se deba usar VPN cuando se vayan a descargar los medios",
+  "type": "provider",
+  "version": "1.0.0",
+  "enabled": false,
+  "endpoint": "https://torrentio.strem.fun/stream/movie/{tmdbId}.json"
+},
+    {
+  "id": "torrentio-series",
+  "name": "Torrentio Series",
+  "descriptionName": "Usa descargas de Torrents, es posible que se deba usar VPN cuando se vayan a descargar los medios",   
+  "type": "provider",
+  "version": "1.0.0",
+  "enabled": false,
+  "endpoint": "https://torrentio.strem.fun/stream/series/{tmdbId}:{season}:{episode}.json"
+},
+   {
+  "id": "torrentio-provider",
+  "name": "Torrentio Peliculas",
+  "descriptionName": "Usa descargas de Torrents, es posible que se deba usar VPN cuando se vayan a descargar los medios",    
+  "type": "provider",
+  "version": "1.0.1",
+  "enabled": true,
+  "endpoint": "https://torrentio.strem.fun/stream/movie/{tmdbId}.json"
+},
+{
+  "id": "torrentio-series",
+  "name": "Torrentio Series",
+  "descriptionName": "Usa descargas de Torrents, es posible que se deba usar VPN cuando se vayan a descargar los medios",
+  "type": "provider",
+  "version": "1.0.1",
+  "enabled": true,
+  "endpoint": "https://torrentio.strem.fun/stream/series/{tmdbId}:{season}:{episode}.json"
+}
   ]
 }
