@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.59",
+  "version": "3.60",
   "plugins": [
     {
       "id": "visuales",
@@ -414,6 +414,17 @@
   "endpoint": "https://cncverse.dpdns.org/u/p_tsv1zpgjw36jl0/stream/{type}/{id}.json",
   "type": "stremio",
   "enabled": true
+},
+   {
+  "id": "app.nuvehub.plus",
+  "name": "Nuve+",
+   "description": "Con el catálogo de Nuve en inglés y español latino.", 
+  "type": "stremio",
+  "endpoint": "https://plus.nuvehub.app/6HFilYvlsiW0BKxVJ9bkL09H0ESvSeWWsejfQhyn0CuiFU3FzM8VBADEvFZL3cV6/stream/{type}/{id}.json",
+  "version": "3.1.1",
+  "enabled": true,
+  "supportedMediaTypes": ["Movie", "TV"],
+  "capabilities": ["Search", "Movies", "Series", "Episodes"]
 },
      {
   "id": "torrentio-provider",
