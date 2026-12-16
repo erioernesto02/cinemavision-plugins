@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.60",
+  "version": "3.61",
   "plugins": [
     {
       "id": "visuales",
@@ -422,6 +422,16 @@
   "type": "stremio",
   "endpoint": "https://plus.nuvehub.app/6HFilYvlsiW0BKxVJ9bkL09H0ESvSeWWsejfQhyn0CuiFU3FzM8VBADEvFZL3cV6/stream/{type}/{id}.json",
   "version": "3.1.1",
+  "enabled": true,
+  "supportedMediaTypes": ["Movie", "TV"],
+  "capabilities": ["Search", "Movies", "Series", "Episodes"]
+},
+   {
+  "id": "community.plaviohd",
+  "name": "PlavioHD",
+  "type": "stremio",
+  "endpoint": "https://hd.plavio.site/stream/{type}/{id}.json",
+  "version": "1.9.325",
   "enabled": true,
   "supportedMediaTypes": ["Movie", "TV"],
   "capabilities": ["Search", "Movies", "Series", "Episodes"]
