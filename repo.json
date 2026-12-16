@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.60",
+  "version": "3.61",
   "plugins": [
     {
     "id": "visuales",
@@ -441,6 +441,16 @@
   "endpoint": "https://cncverse.dpdns.org/u/p_tsv1zpgjw36jl0/stream/{type}/{id}.json",
   "type": "stremio",
   "enabled": true
+},
+    {
+  "id": "community.plaviohd",
+  "name": "PlavioHD",
+  "type": "stremio",
+  "endpoint": "https://hd.plavio.site/stream/{type}/{id}.json",
+  "version": "1.9.325",
+  "enabled": true,
+  "supportedMediaTypes": ["Movie", "TV"],
+  "capabilities": ["Search", "Movies", "Series", "Episodes"]
 },
      {
   "id": "torrentio-provider",
