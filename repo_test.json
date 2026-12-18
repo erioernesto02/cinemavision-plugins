@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.64",
+  "version": "3.65",
   "plugins": [
     {
       "id": "visuales",
@@ -326,7 +326,11 @@
             "movie"
           ],
           "subcategories": [
-            {
+             {
+              "name": "Cubanas",
+              "path": "Peliculas/Cubanas"
+            },
+           {
               "name": "Extranjeras/2010",
               "path": "Peliculas/Extranjeras/2010"
             },
