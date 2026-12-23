@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.65",
+  "version": "3.66",
   "plugins": [
     {
       "id": "visuales",
@@ -506,6 +506,17 @@
     "enabled": true,
     "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/movie/tmdb:{tmdbId}.json"
   },
+   {
+  "id": "cc.wixct.turkar",
+  "name": "Tarboosh",
+  "type": "stremio",
+  "endpoint": "https://tarboosh.wixct.cc/stream/{type}/{id}.json",
+  "icon": "https://tarboosh.wixct.cc/logo.png?v=4",
+  "version": "2.86.17",
+  "enabled": true,
+  "supportedMediaTypes": ["Movie", "TV", "Anime"],
+  "capabilities": ["Search", "Movies", "Series", "Episodes"]
+   },
   {
     "id": "penguplay-auth-series",
     "name": "PenguPlay Series",
