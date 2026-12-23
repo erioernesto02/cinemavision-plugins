@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.64",
+  "version": "3.66",
   "plugins": [
     {
     "id": "visuales",
@@ -501,6 +501,17 @@
   "enabled": true,
   "endpoint": "https://torrentio.strem.fun/stream/movie/{tmdbId}.json"
 },
+{
+  "id": "cc.wixct.turkar",
+  "name": "Tarboosh",
+  "type": "stremio",
+  "endpoint": "https://tarboosh.wixct.cc/stream/{type}/{id}.json",
+  "icon": "https://tarboosh.wixct.cc/logo.png?v=4",
+  "version": "2.86.17",
+  "enabled": true,
+  "supportedMediaTypes": ["Movie", "TV", "Anime"],
+  "capabilities": ["Search", "Movies", "Series", "Episodes"]
+   },
 {
   "id": "torrentio-series",
   "name": "Torrentio Series",
