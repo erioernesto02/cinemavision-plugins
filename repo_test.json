@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.66",
+  "version": "3.67",
   "plugins": [
     {
       "id": "visuales",
@@ -517,6 +517,51 @@
   "supportedMediaTypes": ["Movie", "TV", "Anime"],
   "capabilities": ["Search", "Movies", "Series", "Episodes"]
    },
+  {
+    "id": "wiosinema_hexa",
+    "name": "WioSinema • Hexa",
+    "type": "provider",
+    "endpoint": "https://theemoviedb.hexa.su/api/tmdb/{type}/{tmdbId}",
+    "icon": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+    "version": "1.0.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "wiosinema_powersinema",
+    "name": "WioSinema • PowerSinema",
+    "type": "provider",
+    "endpoint": "https://powersinema.com/api/stream/{type}/{tmdbId}",
+    "icon": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+    "version": "1.0.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV", "Anime"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "wiosinema_superfilmizle",
+    "name": "WioSinema • SuperFilmIzle",
+    "type": "provider",
+    "endpoint": "https://superfilmizle2.icu/api/stream/{type}/{tmdbId}",
+    "icon": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+    "version": "1.0.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "wiosinema_animecix",
+    "name": "WioSinema • AnimeciX",
+    "type": "provider",
+    "endpoint": "https://animecix.tv/api/stream/{type}/{tmdbId}",
+    "icon": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo-20261004.png?rev=2",
+    "version": "1.0.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV", "Anime"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+
   {
     "id": "penguplay-auth-series",
     "name": "PenguPlay Series",
