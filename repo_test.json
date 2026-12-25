@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.68",
+  "version": "3.69",
   "plugins": [
     {
       "id": "visuales",
@@ -524,6 +524,95 @@
     "version": "1.5.0",
     "enabled": true,
     "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/series/tmdb:{tmdbId}:{season}:{episode}.json"
-}
+},
+  {
+    "id": "manitux_dexterpw",
+    "name": "DexterPW",
+    "type": "provider",
+    "endpoint": "https://dexter.pw/api/movie/{tmdbId}?site=dexter",
+    "icon": "https://www.google.com/s2/favicons?domain=dexter.pw&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "manitux_rarefilm",
+    "name": "RareFilm",
+    "type": "provider",
+    "endpoint": "https://rarefilmm.com/?s={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie"],
+    "capabilities": ["Search", "Movies"]
+  },
+  {
+    "id": "manitux_hdfilmcehennemi",
+    "name": "!HDFilmCehennemi",
+    "type": "provider",
+    "endpoint": "https://www.hdfilmcehennemi.life/search?q={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.com&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "manitux_filmmakinesi",
+    "name": "!FilmMakinesi",
+    "type": "provider",
+    "endpoint": "https://filmmakinesi.to/search?q={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=filmmakinesi.to&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "manitux_filmekseni",
+    "name": "!FilmEkseni",
+    "type": "provider",
+    "endpoint": "https://filmekseni.vip/search?q={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=filmekseni.vip&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "manitux_dizibal",
+    "name": "!DiziBal",
+    "type": "provider",
+    "endpoint": "https://dizibal.org/search?q={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["Movie", "TV"],
+    "capabilities": ["Search", "Movies", "Series", "Episodes"]
+  },
+  {
+    "id": "manitux_diziyou",
+    "name": "!DiziYou",
+    "type": "provider",
+    "endpoint": "https://diziyou.one/search?q={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["TV"],
+    "capabilities": ["Search", "Series", "Episodes"]
+  },
+  {
+    "id": "manitux_dizibox",
+    "name": "!DiziBox",
+    "type": "provider",
+    "endpoint": "https://diziboxizle.com/search?q={title}",
+    "icon": "https://www.google.com/s2/favicons?domain=diziboxizle.com&sz=128",
+    "version": "0.1.0",
+    "enabled": true,
+    "supportedMediaTypes": ["TV"],
+    "capabilities": ["Series", "Episodes"]
+  }
+
   ]
 }
