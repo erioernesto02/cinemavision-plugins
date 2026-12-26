@@ -527,25 +527,6 @@
     "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/movie/tmdb:{tmdbId}.json"
   },
    {
-  "id": "cc.wixct.turkar",
-  "name": "Tarboosh",
-  "type": "stremio",
-  "endpoint": "https://tarboosh.wixct.cc/stream/{type}/{id}.json",
-  "icon": "https://tarboosh.wixct.cc/logo.png?v=4",
-  "version": "2.86.17",
-  "enabled": true,
-  "supportedMediaTypes": ["Movie", "TV", "Anime"],
-  "capabilities": ["Search", "Movies", "Series", "Episodes"]
-   },
-  {
-    "id": "penguplay-auth-series",
-    "name": "PenguPlay Series",
-    "type": "provider",
-    "version": "1.5.0",
-    "enabled": true,
-    "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/series/tmdb:{tmdbId}:{season}:{episode}.json"
-},
- {
   "id": "org.latinobox.torbox",
   "name": "LatinoBox",
   "description": "Películas y Series en Español Latino & Castellano (Modo Torrent P2P Directo). Requiere app externa para enlaces magnet.",
@@ -564,6 +545,6 @@
     "Series",
     "Episodes"
   ]
-}
+   }
   ]
 }
