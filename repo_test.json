@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.73",
+  "version": "3.74",
   "plugins": [
     {
       "id": "visuales",
@@ -419,26 +419,6 @@
   "enabled": true,
   "supportedMediaTypes": ["Movie", "TV"],
   "capabilities": ["Search", "Movies", "Series", "Episodes"]
-},
-   {
-  "id": "org.latinobox.torbox",
-  "name": "LatinoBox",
-  "description": "Películas y Series en Español Latino & Castellano (Modo Torrent P2P Directo). Requiere app externa para enlaces magnet.",
-  "type": "stremio",
-  "endpoint": "https://latinobox.daleplay.biz/c/eyJ1c2VyS2V5IjoidXNyX3AycF81NWVjNzFkMWYzOGM1NjU0N2M4IiwidG9yYm94QXBpS2V5IjoiIiwicmVzb2x1dGlvbnMiOlsiMjE2MHAiLCIxMDgwcCIsIjcyMHAiLCI0ODBwIl0sIm1heFNpemVHQiI6MTIwLCJhbGxvd0NhbSI6ZmFsc2UsIm9ubHlDYWNoZWQiOmZhbHNlLCJsYW5nTW9kZSI6ImNhc2NhZGVfbGF0aW5vIn0/stream/{type}/{id}.json",
-  "icon": "https://latinobox.daleplay.biz/assets/logo-latinobox.jpg",
-  "version": "1.3.1",
-  "enabled": true,
-  "supportedMediaTypes": [
-    "Movie",
-    "TV"
-  ],
-  "capabilities": [
-    "Search",
-    "Movies",
-    "Series",
-    "Episodes"
-  ]
 },
    {
   "id": "org.multibridge.stremio.cf",
