@@ -1,6 +1,6 @@
 {
   "name": "CineMaVision Plugins",
-  "version": "3.66",
+  "version": "3.67",
   "plugins": [
     {
     "id": "visuales",
@@ -406,6 +406,27 @@
       "downloadName": "Visuales",
       "searchAvailibity": true
     },
+    {
+  "id": "org.anilab.direct",
+  "name": "AniLab",
+  "description": "Anime en streaming directo HTTPS/HLS (SUB, DUB y Multi-Audio, sin torrents).",
+  "type": "stremio",
+  "endpoint": "https://anilabx.dpdns.org/stream/{type}/{id}.json",
+  "icon": "https://anilabx.dpdns.org/assets/manifest-logo.png?v=1.18.2-997b5021",
+  "version": "1.18.2",
+  "enabled": true,
+  "supportedMediaTypes": [
+    "Movie",
+    "TV",
+    "Anime"
+  ],
+  "capabilities": [
+    "Search",
+    "Movies",
+    "Series",
+    "Episodes"
+  ]
+   },
      {
   "id": "org.multibridge.stremio.cf",
   "name": "Multi Bridge",
