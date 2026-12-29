@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.78",
+  "version": "3.79",
   "plugins": [
     {
       "id": "visuales",
@@ -463,7 +463,7 @@
 },
    {
   "id": "org.multibridge.stremio.cf",
-  "name": "Multi Bridge",
+  "name": "Multi Bridge 1",
    "description": "Enlace en Español a 9 Canales (Cuevana2,PoseidonHD,SeriesKao,CineCalidad,PelisForte,EntrePeliculas,LaMovie,RepelisHD,Kindor",
   "type": "stremio",
   "endpoint": "https://mb-addon-test.worker-vidhide.workers.dev/stream/{type}/{id}.json",
@@ -475,7 +475,7 @@
 },
    {
   "id": "stremio_multi_bridge",
-  "name": "Multi Bridge",
+  "name": "Multi Bridge 2",
   "type": "stremio",
   "priority": 90,
   "capabilities": ["search", "movies", "series", "episodes"],
