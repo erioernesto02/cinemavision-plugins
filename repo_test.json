@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.79",
+  "version": "3.80",
   "plugins": [
     {
       "id": "visuales",
@@ -558,6 +558,17 @@
     "enabled": true,
     "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/series/tmdb:{tmdbId}:{season}:{episode}.json"
 },
+   {
+  "id": "stremio-hdhub",
+  "name": "HDHub",
+  "type": "stremio",
+  "enabled": true,
+  "searchAvailability": true,
+  "priority": 90,
+  "capabilities": ["search", "movies", "series", "episodes"],
+  "description": "Enlaces directos HTTP de películas y series en 2160p, 1080p, 720p y 480p (contenido latino y asiático).",
+  "endpoint": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAsNDgwcCIsInNvcnQiOiJkZXNjIiwiY29udGVudCI6ImxhdGluLGFzaWFuIiwibXEiOjMsIm1wIjo1LCJjYXRhbG9ncyI6ImZlYXR1cmVkLHBvcHVsYXIifQ/stream/{type}/{id}.json"
+   },
   {
     "id": "penguplay-auth-movies",
     "name": "PenguPlay Películas",
