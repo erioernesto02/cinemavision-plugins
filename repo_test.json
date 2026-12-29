@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.77",
+  "version": "3.78",
   "plugins": [
     {
       "id": "visuales",
@@ -549,6 +549,14 @@
   "version": "1.0.1",
   "enabled": true,
   "endpoint": "https://torrentio.strem.fun/stream/series/{tmdbId}:{season}:{episode}.json"
+},
+    {
+    "id": "penguplay-auth-series",
+    "name": "PenguPlay Series",
+    "type": "provider",
+    "version": "1.5.0",
+    "enabled": true,
+    "endpoint": "https://pengu.uk/%7B%22auth_token%22%3A%229jqUqzsSgDEg7e8rTndxrG7Ys0CH-nbYgj5kD0sUSeM%22%7D/stream/series/tmdb:{tmdbId}:{season}:{episode}.json"
 },
   {
     "id": "penguplay-auth-movies",
