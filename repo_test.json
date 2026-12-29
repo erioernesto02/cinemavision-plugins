@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.81",
+  "version": "3.82",
   "plugins": [
     {
       "id": "visuales",
@@ -566,8 +566,8 @@
   "searchAvailability": true,
   "priority": 90,
   "capabilities": ["search", "movies", "series", "episodes"],
-  "description": "Enlaces directos HTTP de películas y series en 1080p y 720p (contenido latino y asiático).",
-  "endpoint": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyIsImNvbnRlbnQiOiJsYXRpbixhc2lhbiIsIm1xIjozLCJtcCI6MywiY2F0YWxvZ3MiOiJmZWF0dXJlZCxwb3B1bGFyIn0/stream/{type}/{id}.json"
+  "description": "Enlaces directos HTTP de películas y series en 2160p, 1080p y 720p.",
+  "endpoint": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjIxNjBwLDEwODBwLDcyMHAiLCJzb3J0IjoiZGVzYyJ9/stream/{type}/{id}.json"
 },
   {
     "id": "penguplay-auth-movies",
