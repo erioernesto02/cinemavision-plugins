@@ -1,6 +1,6 @@
  {
   "name": "CineMaVision Plugins",
-  "version": "3.84",
+  "version": "3.85",
   "plugins": [
     {
       "id": "visuales",
@@ -568,6 +568,17 @@
   "capabilities": ["search", "movies", "series", "episodes"],
   "description": "Enlaces directos HTTP de películas y series en 1080p, 720p y 480p (contenido latino y asiático).",
   "endpoint": "https://hdhub.thevolecitor.qzz.io/eyJ0b3Jib3giOiJ1bnNldCIsInF1YWxpdGllcyI6IjEwODBwLDcyMHAsNDgwcCIsInNvcnQiOiJhc2MiLCJjb250ZW50IjoibGF0aW4sYXNpYW4iLCJtcSI6MiwibXAiOjMsImNhdGFsb2dzIjoiZmVhdHVyZWQscG9wdWxhciJ9/stream/{type}/{id}.json"
+},
+   {
+  "id": "stremio_yastream",
+  "name": "Yastream",
+  "type": "stremio",
+  "priority": 60,
+  "enabled": true,
+  "version": "1.0.0",
+  "description": "Películas y series asiáticas (coreanas y japonesas) vía Yastream",
+  "capabilities": ["movies", "series", "episodes"],
+  "endpoint": "https://yastream.tamthai.de/eyJjYXRhbG9ncyI6WyJraXNza2guc2VyaWVzLktvcmVhbiIsIm9uZXRvdWNodHYuc2VyaWVzLktvcmVhbiIsImFzaWFudHYuc2VyaWVzLktvcmVhbiIsImFzaWFudHYuc2VyaWVzLkphcGFuZXNlIiwia2lzc2JhZS5tb3ZpZS5Lb3JlYW4iLCJraXNzYmFlLnNlcmllcy5Lb3JlYW4iLCJraXNzYmFlLm1vdmllLkphcGFuZXNlIiwia2lzc2JhZS5zZXJpZXMuSmFwYW5lc2UiLCJraXNza2guc2VyaWVzLlNlYXJjaCIsImtpc3NraC5tb3ZpZS5TZWFyY2giLCJvbmV0b3VjaHR2LnNlcmllcy5TZWFyY2giLCJhc2lhbnR2LnNlcmllcy5TZWFyY2giLCJhc2lhbnR2Lm1vdmllLlNlYXJjaCIsImtpc3NiYWUuc2VyaWVzLlNlYXJjaCIsImtpc3NiYWUubW92aWUuU2VhcmNoIiwiaWRyYW1hLnNlcmllcy5pRHJhbWEiLCJpZHJhbWEuc2VyaWVzLlNlYXJjaCJdLCJjYXRhbG9nIjpbImtpc3NraCIsIm9uZXRvdWNodHYiLCJhc2lhbnR2Iiwia2lzc2JhZSIsImlkcmFtYSJdLCJzdHJlYW0iOlsia2lzc2toIiwib25ldG91Y2h0diIsImFzaWFudHYiLCJraXNzYmFlIiwiaWRyYW1hIl0sIm5zZnciOmZhbHNlLCJpbmZvIjpmYWxzZSwibWV0YSI6ZmFsc2UsInBvc3RlciI6InJwZGIiLCJwb3N0ZXJVcmwiOiIiLCJtZnBVcmwiOiIiLCJ0YktleSI6IiIsIm1mcFBhc3MiOiIifQ/stream/{type}/{id}.json"
 },
    {
     "id": "penguplay-auth-movies",
